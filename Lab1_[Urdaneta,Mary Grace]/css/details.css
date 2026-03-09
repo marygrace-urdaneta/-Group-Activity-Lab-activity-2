@@ -1,0 +1,52 @@
+img {
+    display: block;
+    max-width: 20%;
+    height: auto;
+    border-radius: 5px;
+    margin: 5px auto;
+    border: 5px solid #ffffff;
+}
+
+h1, h2, h3, h4, h5 {
+    background: #774b4bc7;
+    color: #ffffff;
+    width: 100%;
+    padding: 1rem 0;
+    text-align: center;
+    font-family: 'Pinyon Script', cursive;
+    font-style: italic;
+}
+
+body {
+    background-color: #c2abbb;
+}
+
+a {
+    display: inline-block; 
+    text-decoration: none;
+    color: #00110f;
+    transition: transform 0.3s ease;
+    font-style: italic; 
+    font-weight: 200px;
+    align-items: center;
+}
+
+body {
+    
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section {
+    max-width: 500px;
+    background: #ffffff8f;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 30px rgba(129, 127, 127, 0);
+    border: 5px solid #5f5f5fb4;
+}
